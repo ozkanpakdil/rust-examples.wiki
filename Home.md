@@ -1,0 +1,3 @@
+Welcome to the rust-examples wiki!
+
+sample xml will be used for testing frizz download and upload.....
